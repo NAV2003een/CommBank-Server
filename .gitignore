@@ -405,3 +405,6 @@ ASALocalRun/
 .localhistory/
 
 
+
+# Local secrets
+CommBank-Server/Secrets.json
